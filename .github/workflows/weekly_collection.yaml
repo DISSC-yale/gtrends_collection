@@ -16,8 +16,7 @@ jobs:
         with:
           python-version: '3.14'
           cache: 'pip'
-      - run: |
-          pip install .
+      - run: pip install . tabulate
       - run: |
           python scripts/weekly_collection.py
           python scripts/build_summary.py

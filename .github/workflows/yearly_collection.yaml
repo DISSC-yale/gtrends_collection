@@ -16,8 +16,7 @@ jobs:
         with:
           python-version: '3.14'
           cache: 'pip'
-      - run: |
-          pip install .
+      - run: pip install . tabulate
       - run: |
           python scripts/yearly_collection.py
           python scripts/build_summary_yearly.py
