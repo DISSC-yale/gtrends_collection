@@ -1,4 +1,4 @@
-Summaries of the data collected as of 10:48:31 PM UTC on 2026-11-19
+Summaries of the data collected as of 10:10:57 PM UTC on 2026-11-24
 
 ## Locations
 
@@ -31,20 +31,20 @@ Summaries of the data collected as of 10:48:31 PM UTC on 2026-11-19
 
 | term                                                |   min |    mean |     std |      max |
 |:----------------------------------------------------|------:|--------:|--------:|---------:|
-| Respiratory syncytial virus (/g/11hy9m64ws)         |  0.00 |   92.71 |  233.30 | 29840.18 |
+| Respiratory syncytial virus (/g/11hy9m64ws)         |  0.00 |   92.68 |  233.18 | 29840.18 |
 | Respiratory syncytial virus vaccine (/g/11j30ybfx6) |  0.00 |   32.16 |  129.08 | 30153.91 |
 | Nirsevimab (/g/11q4gh4b8f)                          |  0.00 |    1.18 |   75.63 | 23005.75 |
 | Bronchiolitis obliterans (/m/0b7k33)                |  0.00 |   27.80 |   92.51 | 29186.74 |
-| Influenza (/m/0cycc)                                |  0.00 | 3161.12 | 2135.67 | 33780.37 |
+| Influenza (/m/0cycc)                                |  0.00 | 3159.25 | 2133.55 | 33780.37 |
 | 9mm                                                 |  0.00 | 1049.67 |  603.71 | 30122.85 |
 | Naloxone                                            |  0.00 |   41.28 |  114.30 | 28599.73 |
 | bronchiolitis                                       |  0.00 |   23.90 |   78.53 | 20257.19 |
 | drug overdose                                       |  0.00 |   36.26 |   82.81 | 23704.54 |
 | heat exhaustion                                     |  0.00 |   48.98 |  106.01 | 34419.60 |
 | heat stroke                                         |  0.00 |   75.10 |   93.97 | 22370.12 |
-| influenza                                           |  0.00 |  360.67 |  338.44 | 17614.05 |
+| influenza                                           |  0.00 |  360.46 |  337.79 | 17614.05 |
 | narcan                                              |  0.00 |   69.68 |  110.34 | 25834.37 |
 | nirsevimab                                          |  0.00 |    0.92 |   45.93 | 14670.98 |
 | overdose                                            |  0.00 |  610.40 |  237.46 | 36611.35 |
-| rsv                                                 |  0.00 |  421.06 |  390.52 | 29555.38 |
+| rsv                                                 |  0.00 |  420.84 |  390.05 | 29555.38 |
 | shotgun                                             |  0.00 | 1520.45 |  618.69 | 32129.36 |
