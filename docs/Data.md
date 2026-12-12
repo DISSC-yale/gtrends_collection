@@ -1,4 +1,4 @@
-Summaries of the data collected as of 10:26:21 PM UTC on 2026-12-05
+Summaries of the data collected as of 10:08:15 PM UTC on 2026-12-12
 
 ## Locations
 
@@ -14,7 +14,7 @@ Summaries of the data collected as of 10:26:21 PM UTC on 2026-12-05
 | Nirsevimab (/g/11q4gh4b8f)                          | 2003-12-28 | 2026-11-29 |
 | Bronchiolitis obliterans (/m/0b7k33)                | 2003-12-28 | 2026-11-29 |
 | Asthma (/m/0c78m)                                   | 2003-12-28 | 2026-11-15 |
-| Influenza (/m/0cycc)                                | 2003-12-28 | 2026-11-29 |
+| Influenza (/m/0cycc)                                | 2003-12-28 | 2026-12-06 |
 | 9mm                                                 | 2003-12-28 | 2026-11-29 |
 | Naloxone                                            | 2003-12-28 | 2026-11-29 |
 | albuterol                                           | 2003-12-28 | 2026-11-15 |
@@ -24,12 +24,12 @@ Summaries of the data collected as of 10:26:21 PM UTC on 2026-12-05
 | drug overdose                                       | 2003-12-28 | 2026-11-29 |
 | heat exhaustion                                     | 2003-12-28 | 2026-11-29 |
 | heat stroke                                         | 2003-12-28 | 2026-11-29 |
-| influenza                                           | 2003-12-28 | 2026-11-29 |
+| influenza                                           | 2003-12-28 | 2026-12-06 |
 | inhaler                                             | 2003-12-28 | 2026-11-15 |
 | narcan                                              | 2003-12-28 | 2026-11-29 |
 | nirsevimab                                          | 2003-12-28 | 2026-11-29 |
 | overdose                                            | 2003-12-28 | 2026-11-29 |
-| rsv                                                 | 2003-12-28 | 2026-11-29 |
+| rsv                                                 | 2003-12-28 | 2026-12-06 |
 | shotgun                                             | 2003-12-28 | 2026-11-29 |
 | wheezing                                            | 2003-12-28 | 2026-11-29 |
 
@@ -42,7 +42,7 @@ Summaries of the data collected as of 10:26:21 PM UTC on 2026-12-05
 | Nirsevimab (/g/11q4gh4b8f)                          |  0.00 |    2.26 |    83.98 |   12466.52 |
 | Bronchiolitis obliterans (/m/0b7k33)                |  0.00 |   51.53 |  4543.69 | 2077404.38 |
 | Asthma (/m/0c78m)                                   |  0.00 |  451.92 |  4403.80 | 1408449.40 |
-| Influenza (/m/0cycc)                                |  0.00 | 2515.46 |  6441.92 | 1763593.87 |
+| Influenza (/m/0cycc)                                |  0.00 | 2516.63 |  6441.27 | 1763593.87 |
 | 9mm                                                 |  0.00 |  771.08 |  4898.49 | 2040894.99 |
 | Naloxone                                            |  0.00 |   83.29 | 13085.37 | 6706513.72 |
 | albuterol                                           |  0.00 |  101.40 |  4303.64 | 1898367.98 |
@@ -52,11 +52,11 @@ Summaries of the data collected as of 10:26:21 PM UTC on 2026-12-05
 | drug overdose                                       |  0.00 |   72.62 | 11176.08 | 5575236.16 |
 | heat exhaustion                                     |  0.00 |   56.20 |  2848.54 |  982450.34 |
 | heat stroke                                         |  0.00 |   67.98 |  3812.65 | 1104079.47 |
-| influenza                                           |  0.00 |  195.54 |  3584.70 | 1362586.92 |
+| influenza                                           |  0.00 |  195.69 |  3584.03 | 1362586.92 |
 | inhaler                                             |  0.00 |  136.92 |  4330.88 | 2175576.38 |
 | narcan                                              |  0.00 |   79.15 |  4535.28 | 1643030.73 |
 | nirsevimab                                          |  0.00 |   32.05 |  2686.15 | 1325261.88 |
 | overdose                                            |  0.00 |  363.23 |  5397.54 | 2339361.70 |
-| rsv                                                 |  0.00 |  292.24 |  2999.88 | 1175033.41 |
+| rsv                                                 |  0.00 |  292.29 |  2999.75 | 1175033.41 |
 | shotgun                                             |  0.00 | 1018.08 |  2924.61 | 1194879.84 |
 | wheezing                                            |  0.00 |   67.85 |  8186.51 | 4494241.53 |
