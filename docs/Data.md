@@ -1,4 +1,4 @@
-Summaries of the data collected as of 10:08:15 PM UTC on 2026-12-12
+Summaries of the data collected as of 09:11:33 PM UTC on 2026-12-16
 
 ## Locations
 
@@ -10,11 +10,13 @@ Summaries of the data collected as of 10:08:15 PM UTC on 2026-12-12
 | term                                                | min        | max        |
 |:----------------------------------------------------|:-----------|:-----------|
 | Respiratory syncytial virus (/g/11hy9m64ws)         | 2003-12-28 | 2026-11-29 |
+| Covid-19 (/g/11j2cc_qll)                            | 2003-12-28 | 2026-12-13 |
 | Respiratory syncytial virus vaccine (/g/11j30ybfx6) | 2003-12-28 | 2026-11-29 |
 | Nirsevimab (/g/11q4gh4b8f)                          | 2003-12-28 | 2026-11-29 |
 | Bronchiolitis obliterans (/m/0b7k33)                | 2003-12-28 | 2026-11-29 |
 | Asthma (/m/0c78m)                                   | 2003-12-28 | 2026-11-15 |
 | Influenza (/m/0cycc)                                | 2003-12-28 | 2026-12-06 |
+| Measles (/m/0g2gb)                                  | 2003-12-28 | 2026-12-13 |
 | 9mm                                                 | 2003-12-28 | 2026-11-29 |
 | Naloxone                                            | 2003-12-28 | 2026-11-29 |
 | albuterol                                           | 2003-12-28 | 2026-11-15 |
@@ -38,11 +40,13 @@ Summaries of the data collected as of 10:08:15 PM UTC on 2026-12-12
 | term                                                |   min |    mean |      std |        max |
 |:----------------------------------------------------|------:|--------:|---------:|-----------:|
 | Respiratory syncytial virus (/g/11hy9m64ws)         |  0.00 |   92.80 |  5787.25 | 4434828.10 |
+| Covid-19 (/g/11j2cc_qll)                            |  0.00 | 9243.42 | 26363.84 |  327128.37 |
 | Respiratory syncytial virus vaccine (/g/11j30ybfx6) |  0.00 |   69.63 |  8844.00 | 5368845.95 |
 | Nirsevimab (/g/11q4gh4b8f)                          |  0.00 |    2.26 |    83.98 |   12466.52 |
 | Bronchiolitis obliterans (/m/0b7k33)                |  0.00 |   51.53 |  4543.69 | 2077404.38 |
 | Asthma (/m/0c78m)                                   |  0.00 |  451.92 |  4403.80 | 1408449.40 |
 | Influenza (/m/0cycc)                                |  0.00 | 2516.63 |  6441.27 | 1763593.87 |
+| Measles (/m/0g2gb)                                  |  0.00 |  139.42 |   679.88 |   58335.58 |
 | 9mm                                                 |  0.00 |  771.08 |  4898.49 | 2040894.99 |
 | Naloxone                                            |  0.00 |   83.29 | 13085.37 | 6706513.72 |
 | albuterol                                           |  0.00 |  101.40 |  4303.64 | 1898367.98 |
