@@ -6,7 +6,7 @@ if __name__ == "__main__":
 
     from gtrends_collection import Collector, write_to_dataset
 
-    collector = Collector()
+    collector = Collector(out_dir="data_yearly")
     try:
         collector.process_batches(resolution="year")
     except errors.HttpError as e:

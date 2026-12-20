@@ -1,10 +1,11 @@
 """Collect Google Trends health data."""
 
 import datetime
-from os import getenv
-from os.path import isfile
+from os import getenv, listdir
+from os.path import isfile, isdir, getmtime
 from time import sleep
 from typing import ClassVar, Dict, List, Union
+from urllib.parse import unquote_plus
 
 from apiclient import discovery, errors
 from pandas import DataFrame, concat, json_normalize, to_datetime
@@ -73,10 +74,12 @@ class Collector:
         terms_per_batch: int = 1,
         wait_time: float = 0.1,
         version: str = "v1beta",
+        out_dir: str = "data",
     ):
         self._regular_wait_time = wait_time
         self.scope_dir = scope_dir
         self.max_terms = terms_per_batch
+        self.collected_terms = None
 
         key = getenv("GOOGLE_API_KEY")
         if not key and isfile(f"{key_dir}/.env"):
@@ -96,6 +99,12 @@ class Collector:
             discoveryServiceUrl=f"https://trends.googleapis.com/$discovery/rest?version={version}",
             developerKey=key,
         )
+
+        if isdir(out_dir):
+            self.collected_terms = {
+                unquote_plus(term_dir.replace("term=", "")): getmtime(f"{out_dir}/{term_dir}/part-0.parquet")
+                for term_dir in listdir(out_dir)
+            }
 
     def process_batches(
         self,
@@ -132,7 +141,17 @@ class Collector:
         if end:
             params["time_endDate"] = end
 
-        terms = override_terms if override_terms else read_scope(self.scope_dir, "terms")
+        if override_terms:
+            terms = override_terms
+        else:
+            terms = read_scope(self.scope_dir, "terms")
+            if self.collected_terms:
+                terms = [
+                    term[0]
+                    for term in sorted(
+                        {term: self.collected_terms.get(term, -1) for term in terms}.items(), key=lambda x: x[1]
+                    )
+                ]
         locations = override_location if override_location else read_scope(self.scope_dir, "locations")
         locations = {loc if len(loc) < 9 else loc.split("-")[2] for loc in locations}
 
